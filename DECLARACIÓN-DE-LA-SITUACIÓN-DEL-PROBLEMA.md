@@ -1,0 +1,2 @@
+# **PROBLEMA DEL PROYECTO**
+## Creemos que para los docentes hacer a diario anotaciones a mano les toma tiempo del cual ese tiempo lo pueden invertir en las clases. Como el papel no ayuda con el medio ambiente esto seria una gran ayuda por lo que ese papel de anotaciones ya no estaría físicamente sino virtualmente. También notamos que muchas anotaciones se perdían por lo que no se le hacia el debido proceso al alumno por su falta disciplinaria.
